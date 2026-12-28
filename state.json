@@ -24,6 +24,14 @@
       "shop": "Wild-1",
       "extra": ""
     },
+    "w10000000000101642": {
+      "uid": "w10000000000101642",
+      "title": "TIEMCO　ティムコ 【初売り特価】ティムコ(TIEMCO) ユーフレックス・BS FFスターターキットII 906-4",
+      "price": "17 490 ¥",
+      "link": "https://webshop.wild1.co.jp/websitevue/onlinestore/product/0000000000101642",
+      "shop": "Wild-1",
+      "extra": ""
+    },
     "w10000000000243214": {
       "uid": "w10000000000243214",
       "title": "Daysprout　ディスプラウト ディスプラウト　DSベビーバイブ G2　40mm【1091カラー】（DAYSPROUT）",
@@ -9888,14 +9896,6 @@
       "shop": "Wild-1",
       "extra": ""
     },
-    "w10000000000101642": {
-      "uid": "w10000000000101642",
-      "title": "TIEMCO　ティムコ 【初売り特価】ティムコ(TIEMCO) ユーフレックス・BS FFスターターキットII 906-4",
-      "price": "17 490 ¥",
-      "link": "https://webshop.wild1.co.jp/websitevue/onlinestore/product/0000000000101642",
-      "shop": "Wild-1",
-      "extra": ""
-    },
     "w10000000000101458": {
       "uid": "w10000000000101458",
       "title": "Luminox　ルミノックス Luminox WILD-1 3001 40thAnnive",
@@ -12297,5 +12297,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-28T13:16:15.089726+03:00"
+  "last_check": "2026-12-28T13:21:01.801244+03:00"
 }
