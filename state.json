@@ -10464,6 +10464,14 @@
       "shop": "Wild-1",
       "extra": ""
     },
+    "w10000000000076179": {
+      "uid": "w10000000000076179",
+      "title": "Tenryu　テンリュウ（天龍） 天龍（TENRYU）ホライゾンLJ HLJ621B-FML",
+      "price": "25 080 ¥",
+      "link": "https://webshop.wild1.co.jp/websitevue/onlinestore/product/0000000000076179",
+      "shop": "Wild-1",
+      "extra": ""
+    },
     "w10000000000074525": {
       "uid": "w10000000000074525",
       "title": "WILD BASE　ワイルドベース ｷｬﾝﾊﾟｰｽﾞﾎﾟﾝﾁｮﾗｯﾌﾟｽｶｰﾄ",
@@ -12305,5 +12313,5 @@
       "extra": ""
     }
   },
-  "last_check": "2026-12-29T10:51:02.119298+03:00"
+  "last_check": "2026-12-29T10:55:53.933671+03:00"
 }
